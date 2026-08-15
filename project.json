@@ -1,0 +1,7 @@
+{
+  "name": "carbon-emission-analysis-functional",
+  "title": "Carbon Emission Analysis Functional",
+  "description": "Estimates emissions by activity category from included data.",
+  "kind": "python",
+  "index": 62
+}
